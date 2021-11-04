@@ -75,14 +75,17 @@ docker run -it -v $(pwd)/traces:/home/traces esmf-profiler-image esmf-profiler -
 
 2. Create a new empty repository on Github.
 
-3 Run the following to run a trace and push the results to the repo you created
+3. Run the following to run a trace and push the results to the repo you created
 ```bash
 esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git@github.com:<repo-url>
 ```
 
 4. Verify the output has been published to the repository
 
-5. Verify All Installation Checks
+5. Verify the branch renders the GUI correctly when accessed via GitHub Pages using the GITHUBPAGES-URL/USERNAME/REPORTNAME URL schema to access.
+*You will need to enable Github Pages for the repository*
+
+6. Verify All Installation Checks
 
 
 ## Local file system static site UI testing

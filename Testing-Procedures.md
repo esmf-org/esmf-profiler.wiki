@@ -1,6 +1,6 @@
 ## Set up branch for testing
 
-Clone to repository and check out the branch to be tested.
+Clone the repository and check out the branch to be tested.
 Assume the branch to be tested is called `feature/new` and the final desired result is for `feature/new` to be merged into the `development` branch.  We need to merge locally to test.
 
 **Important:  Always create a fresh clone in a new directory**

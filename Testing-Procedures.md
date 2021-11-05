@@ -75,10 +75,13 @@ docker build -t esmf-profiler-image . --no-cache
 
 2. Process a test trace using the newly built image
 ```bash
-docker run -it -v $(pwd)/traces:/home/traces esmf-profiler-image esmf-profiler -t /home/traces -n 'automatedtest' -o /home/traces/output
+docker run -it -v $(pwd)/testout:/home/testout esmf-profiler-image esmf-profiler -t /home/esmf-profiler/tests/fixtures/test-traces/atm-ocn-concurrent -n 'automatedtest' -o /home/testout
 ```
+- [ ] verify `testout` directory contains static site files
+- [ ] verify `testout/data` has `load_balance.json` and `site.json` files
 
-3. Verify All Installation Checks
+
+
 
 ## Push Profile to GitHub
 
@@ -90,6 +93,7 @@ docker run -it -v $(pwd)/traces:/home/traces esmf-profiler-image esmf-profiler -
 ```bash
 esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git@github.com:<repo-url>
 ```
+
 
 4. Verify the output has been published to the repository
 

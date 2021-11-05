@@ -100,7 +100,7 @@ esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git
 
 ## Profile Site UI Testing
 
-**Note:  These tests need to be repeated.  (1) local file system and (2) pushed to GitHub.io .
+**Note:  These tests need to be repeated.  (1) site accessed from local file system and (2) site pushed to GitHub.io.**
 
 1. Generate profile site.
 ```bash

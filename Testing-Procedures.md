@@ -87,23 +87,18 @@ docker run -it -v $(pwd)/testout:/home/testout esmf-profiler-image esmf-profiler
 
 1. Follow procedures for local install
 
-2. Create a new empty repository on Github.
+2. Create a new empty repository on GitHub or use an existing one.  **Enable Github Pages for the repository.**
 
-3. Run the following to run a trace and push the results to the repo you created
+3. Process a trace and push the results to the remote repository.
 ```bash
 esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git@github.com:<repo-url>
 ```
+- [ ] verify that static site is committed and pushed to remove repo (navigate to GitHub to confirm commit is there)
+- [ ] verify that static site is in the correct place in the directory structure (username/name)
+- [ ] verify that the site GUI is displayed as expected at the URL
 
 
-4. Verify the output has been published to the repository
-
-5. Verify the branch renders the GUI correctly when accessed via GitHub Pages using the GITHUBPAGES-URL/USERNAME/REPORTNAME URL schema to access.
-*You will need to enable Github Pages for the repository*
-
-6. Verify All Installation Checks
-
-
-## Local file system static site UI testing
+## Profile Site UI Testing
 
 1. Generate a static site by locally executing:  "esmf-profiler -t /path/to/test-traces/atm-ocn -n myname -o out" from the venv (set up in previous step)
 2. Perform these UI checks in Chrome, Firefox, and IE:

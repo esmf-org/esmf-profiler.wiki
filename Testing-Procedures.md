@@ -52,14 +52,14 @@ pip install -e .[test]
 ```bash
 python -m pytest 
 ```
-- [ ] verify all tests pass
+- [ ] verify all pytest tests pass
 
 6.  Run esmf-profiler
 ```bash
 esmf-profiler
 ```
 
-- [ ] verify usage message is displayed
+- [ ] verify esmf-profiler usage message is displayed with no command line args
 
 
 

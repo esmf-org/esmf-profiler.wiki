@@ -100,20 +100,28 @@ esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git
 
 ## Profile Site UI Testing
 
-1. Generate a static site by locally executing:  "esmf-profiler -t /path/to/test-traces/atm-ocn -n myname -o out" from the venv (set up in previous step)
+**Note:  These tests need to be repeated.  (1) local file system and (2) pushed to GitHub.io .
+
+1. Generate profile site.
+```bash
+esmf-profiler -t ./tests/fixtures/test-traces/atm-ocn-concurrent -n myname -o out
+```
+Note: for local testing, do not pass the `--push` option.  For remote testing add the `--push` option above.
+
 2. Perform these UI checks in Chrome, Firefox, and IE:
-    -  Open out/index.html in the browser from the local file system
-    -  Verify that the site title is correctly displayed at the top of the page and in the browser tab or title bar
-    -  Verify that the timestamp is correctly displayed at the top of the page
-    -  Verify that version number displayed in upper right matches installed version
-    -  Verify the menu items (currently only Load Balance) work as expected
-    -  Verify left menu expand/collapse option works correctly
-    -  Test drill down functionality of Load Balance chart:
-         - Drill down until reaching max depth.  Verify error message is displayed.
-         - Verify breadcrumb functions correctly.  Navigate up and down the levels.  Jump between depth levels.
-    - Verify Select All / Select None function properly at several different levels
-    - Verify that turning on/off individual items in the legend works and chart updates as expected
-    - Verify chart image download options work as expected (PNG, JPEG, etc.)
-    - Verify view in full screen chart option works as expected
+    - [ ] the root "index.html" displays the site in the browser
+    - [ ] the site title is correctly displayed at the top of the page and in the browser tab or title bar
+    - [ ] the timestamp is correctly displayed at the top of the page
+    - [ ] the version number displayed in upper left matches installed version of esmf-profiler
+    - [ ] the menu items (currently only Load Balance) work as expected
+    - [ ] left menu expand/collapse option works correctly
+    - [ ] drill down functionality of Load Balance chart works:
+         - [ ] drill down until reaching max depth and verify error message is displayed.
+         - [ ] breadcrumb functions correctly when navigating up and down the levels and jumping between depth levels.
+    - [ ] Select All / Select None function properly at several different levels
+    - [ ] turning on/off individual items in the legend works and chart updates as expected
+    - [ ] chart image download options work as expected (PNG, JPEG, etc.)
+    - [ ] full screen chart option works as expected
+
 3. Open Javascript console in Chrome and reload page several times.
-   - Check for any errors or warnings in the console while clicking through the site.
+   - [ ] no Javascript errors are produced and any warnings are understood

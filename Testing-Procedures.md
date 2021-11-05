@@ -33,7 +33,7 @@ chmod +x ./install.sh
 ./install.sh
 ``````
 - [ ] directory `./venv` is created
-- [ ] verify `./venv/bin/activate` has `PYTHONPATH` and `LD_LIBRARY_PATH` correctly set at bottom of script and that those paths exist
+- [ ] `./venv/bin/activate` has `PYTHONPATH` and `LD_LIBRARY_PATH` correctly set at bottom of script and those paths exist
 
 3.  Activate the [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/).
 ```bash
@@ -45,21 +45,21 @@ source ./venv/bin/activate
 pip install -e .[test] 
 ```
 
-- [ ] verify version tag of esmf-profiler python package is as expected
+- [ ] version tag of esmf-profiler python package is as expected
 
 
 5.  Run pytests
 ```bash
 python -m pytest 
 ```
-- [ ] verify all pytest tests pass
+- [ ] all pytest tests pass
 
 6.  Run esmf-profiler
 ```bash
 esmf-profiler
 ```
 
-- [ ] verify esmf-profiler usage message is displayed with no command line args
+- [ ] esmf-profiler usage message is displayed when run with no command line args
 
 
 
@@ -70,15 +70,15 @@ esmf-profiler
 ```bash
 docker build -t esmf-profiler-image . --no-cache
 ```
-- [ ] verify docker build completes without error
+- [ ] docker build completes without error
 
 
 2. Process a test trace using the newly built image
 ```bash
 docker run -it -v $(pwd)/testout:/home/testout esmf-profiler-image esmf-profiler -t /home/esmf-profiler/tests/fixtures/test-traces/atm-ocn-concurrent -n 'automatedtest' -o /home/testout
 ```
-- [ ] verify `testout` directory contains static site files
-- [ ] verify `testout/data` has `load_balance.json` and `site.json` files
+- [ ] `testout` directory contains static site files
+- [ ] `testout/data` has `load_balance.json` and `site.json` files
 
 
 
@@ -93,9 +93,9 @@ docker run -it -v $(pwd)/testout:/home/testout esmf-profiler-image esmf-profiler
 ```bash
 esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git@github.com:<repo-url>
 ```
-- [ ] verify that static site is committed and pushed to remove repo (navigate to GitHub to confirm commit is there)
-- [ ] verify that static site is in the correct place in the directory structure (username/name)
-- [ ] verify that the site GUI is displayed as expected at the URL
+- [ ] static site is committed and pushed to remote repo (navigate to GitHub to confirm commit is there)
+- [ ] static site is in the correct place in the directory structure (username/name)
+- [ ] static site GUI is displayed as expected at the URL
 
 
 ## Profile Site UI Testing

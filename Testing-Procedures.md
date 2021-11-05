@@ -33,7 +33,7 @@ chmod +x ./install.sh
 ./install.sh
 ``````
 - [ ] directory `./venv` is created
-- [ ] verify `./venv/bin/activate` has `PYTHONPATH` and `LD_LIBRARY_PATH` correctly set at bottom of script 
+- [ ] verify `./venv/bin/activate` has `PYTHONPATH` and `LD_LIBRARY_PATH` correctly set at bottom of script and that those paths exist
 
 3.  Activate the [virtual environment](https://packaging.python.org/guides/installing-using-pip-and-virtual-environments/).
 ```bash

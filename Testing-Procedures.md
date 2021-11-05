@@ -40,18 +40,28 @@ chmod +x ./install.sh
 source ./venv/bin/activate
 ```
 
-6.  For pre-release, install the *esmf-profiler* using [pip editable install](https://pip.pypa.io/en/latest/cli/pip_install/#editable-installs).  Running tests require access to [PyPi Public Repositories](https://pypi.org/).  This step is optional, but encouraged.  
+4.  Install the *esmf-profiler* using [pip editable install](https://pip.pypa.io/en/latest/cli/pip_install/#editable-installs).  
 ```bash
-pip install -e . or pip install -e .[test] // to run tests
+pip install -e .[test] 
 ```
 
-7.  Confirm the installation was successful.  If so, you should now be able to type ```esmf-profiler``` into your terminal and see the help output.
+- [ ] verify version tag of esmf-profiler python package is as expected
+
+
+5.  Run pytests
 ```bash
-python -m pytest // optional, to run tests
+python -m pytest 
+```
+- [ ] verify all tests pass
+
+6.  Run esmf-profiler
+```bash
 esmf-profiler
 ```
 
-8.  Verify All Installation Checks
+- [ ] verify usage message is displayed
+
+
 
 ## Docker Image Build and Run
 

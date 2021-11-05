@@ -70,6 +70,8 @@ esmf-profiler
 ```bash
 docker build -t esmf-profiler-image . --no-cache
 ```
+- [ ] verify docker build completes without error
+
 
 2. Process a test trace using the newly built image
 ```bash

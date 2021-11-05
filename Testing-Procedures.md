@@ -66,8 +66,9 @@ esmf-profiler
 ## Docker Image Build and Run
 
 1. Build the image
+**Important:  use `--no-cache` argument to rebuild all layers**
 ```bash
-docker build -t esmf-profiler-image .
+docker build -t esmf-profiler-image . --no-cache
 ```
 
 2. Process a test trace using the newly built image

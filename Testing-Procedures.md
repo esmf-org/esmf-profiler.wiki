@@ -60,7 +60,9 @@ esmf-profiler
 ```
 
 - [ ] esmf-profiler usage message is displayed when run with no command line args
-
+- [ ] Run the local development server with the server flag
+- [ ] Verify the profile is viewable locally on port 8000
+- [ ] Verify exiting the script kills the local server
 
 
 ## Docker Image Build and Run

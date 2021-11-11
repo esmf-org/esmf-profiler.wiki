@@ -102,6 +102,11 @@ esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git
 - [ ] static site is in the correct place in the directory structure (username/name)
 - [ ] static site GUI is displayed as expected at the URL
 
+4.  Repeat push
+```bash
+esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git@github.com:<repo-url>
+```
+- [ ] request to repeat push should report that there is nothing to push and return success
 
 ## Profile Site UI Testing
 

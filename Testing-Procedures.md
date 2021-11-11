@@ -106,7 +106,7 @@ esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git
 ```bash
 esmf-profiler -t tests/fixtures/test-traces -n 'profilepushtest' -o ./out -p git@github.com:<repo-url>
 ```
-- [ ] request to repeat push should report that there is nothing to push and return success
+- [ ] request to repeat push should succeed
 
 ## Profile Site UI Testing
 

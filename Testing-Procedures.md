@@ -60,7 +60,7 @@ esmf-profiler
 ```
 - [ ] esmf-profiler usage message is displayed when run with no command line args
 
-7. Run a test profile and view using local server flag
+7. Generate a test profile and view the result using the local server flag
 ```bash
 esmf-profiler -t ./tests/fixtures/test-traces -n "testname" -o "testoutput" -s
 ```

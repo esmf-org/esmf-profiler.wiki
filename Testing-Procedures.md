@@ -54,15 +54,17 @@ python -m pytest
 ```
 - [ ] all pytest tests pass
 
-6.  Run esmf-profiler
+6.  Run esmf-profiler without arguments
 ```bash
 esmf-profiler
 ```
-
 - [ ] esmf-profiler usage message is displayed when run with no command line args
-- [ ] Run the local development server with the server flag
-- [ ] Verify the profile is viewable locally on port 8000
-- [ ] Verify exiting the script kills the local server
+
+7. Run a test profile and view using local server flag
+```bash
+esmf-profiler -t ./tests/fixtures/test-traces -n "testname" -o "testoutput" -s
+- [ ] Verify the generated profile is viewable on a browser using port 8000
+- [ ] Verify exiting the app kills the local server process cleanly
 
 
 ## Docker Image Build and Run

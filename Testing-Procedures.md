@@ -24,7 +24,6 @@ chmod +x ./install.sh
 ```bash
 ./install_dependencies.sh
 ```
-- [ ] `./dependencies/INSTALL/swig-4.0.2` exists
 - [ ] `./dependencies/INSTALL/babeltrace2-2.0.4` exists
 - [ ] `./dependencies/INSTALL/babeltrace2-2.0.4/bin/babeltrace2` executes and produces a usage message
 

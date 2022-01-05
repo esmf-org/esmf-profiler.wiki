@@ -61,7 +61,7 @@ esmf-profiler
 
 7. Generate a test profile and view the result using the local server flag
 ```bash
-esmf-profiler -t ./tests/fixtures/test-traces -n "testname" -o "testoutput" -s
+esmf-profiler -t ./tests/fixtures/test-traces/atm-ocn-concurrent -n "testname" -o "testoutput" -s
 ```
 - [ ] Verify the generated profile is viewable on a browser using port 8000
 - [ ] Verify exiting the app kills the local server process cleanly
